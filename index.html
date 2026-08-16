@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toldos e Coberturas em Brasília DF | Vitarii</title>
+    
+    <!-- Tag de Verificação do Search Console -->
+    <meta name="google-site-verification" content="xzZ-ZfPCVAYF-O9miH6GbLqyXWsMlj3D2az3ocleiXY" />
+    
+    <!-- Google tag (gtag.js) - Google Ads -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18346837270"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-18346837270');
+    </script>
+    
+    <!-- SEO e Localização -->
+    <meta name="description" content="Especialistas em toldos, coberturas de policarbonato e lonas em Brasília e todo o DF. Projetos sob medida, manutenção e orçamento gratuito.">
+    <meta name="keywords" content="toldos brasília, coberturas df, toldo articulado brasília, cobertura policarbonato df, conserto de toldo df">
+    <meta name="geo.region" content="BR-DF">
+    <meta name="geo.placename" content="Brasília">
+    
+    <!-- Ícone da Aba -->
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    
+    <!-- Estilos (Tailwind), Ícones e Fontes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Configuração do Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        vitaare: {
+                            blue: '#0047AB',    // Cobalt Blue
+                            lightBlue: '#3b82f6', // Tailwind blue-500
+                            darkBlue: '#002D62',
+                            yellow: '#FFD700',  // Gold/Yellow
+                            light: '#f8fafc',
+                            white: '#ffffff',
+                            gray: '#4b5563'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Estilos CSS Customizados -->
+    <style>
+        /* Custom styles for animations and specific tweaks */
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 71, 171, 0.8), rgba(0, 45, 98, 0.9)), url('img/fundo-hero.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        /* Mobile menu transition */
+        #mobile-menu {
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        #mobile-menu.open {
+            max-height: 300px; /* Adjust based on content */
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="font-sans bg-vitaare-light text-gray-800 antialiased selection:bg-vitaare-yellow selection:text-vitaare-darkBlue">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-vitaare-white shadow-md transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+               <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="flex items-center group">
+                        <!-- Altere 'img/sua-logo.png' para o nome exato do seu arquivo -->
+                        <img src="img/logo-vitarii-1.png" alt="Vitaare Toldos e Coberturas" class="h-14 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#coberturas" class="text-gray-600 hover:text-vitaare-blue font-medium transition-colors border-b-2 border-transparent hover:border-vitaare-yellow py-2">Coberturas</a>
+                    <a href="#toldos" class="text-gray-600 hover:text-vitaare-blue font-medium transition-colors border-b-2 border-transparent hover:border-vitaare-yellow py-2">Toldos</a>
+                    <a href="#manutencao" class="text-gray-600 hover:text-vitaare-blue font-medium transition-colors border-b-2 border-transparent hover:border-vitaare-yellow py-2">Manutenção</a>
+                    <a href="#servicos" class="text-gray-600 hover:text-vitaare-blue font-medium transition-colors border-b-2 border-transparent hover:border-vitaare-yellow py-2">Serviços</a>
+                    <a href="#quemsomos" class="text-gray-600 hover:text-vitaare-blue font-medium transition-colors border-b-2 border-transparent hover:border-vitaare-yellow py-2">Quem Somos</a>
+                    <a href="#faq" class="text-gray-600 hover:text-vitaare-blue font-medium transition-colors border-b-2 border-transparent hover:border-vitaare-yellow py-2">FAQ</a>
+                    <a href="#contato" class="bg-vitaare-blue text-white px-5 py-2.5 rounded-full font-semibold hover:bg-vitaare-darkBlue shadow-md hover:shadow-lg transition-all ring-2 ring-transparent hover:ring-vitaare-yellow">Contato</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-vitaare-blue hover:text-vitaare-darkBlue focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="md:hidden bg-vitaare-white border-t border-gray-100 shadow-lg absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1 flex flex-col">
+                <a href="#coberturas" class="mobile-link block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-vitaare-blue hover:bg-blue-50">Coberturas</a>
+                <a href="#toldos" class="mobile-link block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-vitaare-blue hover:bg-blue-50">Toldos</a>
+                <a href="#manutencao" class="mobile-link block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-vitaare-blue hover:bg-blue-50">Manutenção</a>
+                <a href="#servicos" class="mobile-link block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-vitaare-blue hover:bg-blue-50">Serviços</a>
+                <a href="#quemsomos" class="mobile-link block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-vitaare-blue hover:bg-blue-50">Quem Somos</a>
+                <a href="#faq" class="mobile-link block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-vitaare-blue hover:bg-blue-50">FAQ</a>
+                <a href="#contato" class="mobile-link mt-4 block text-center bg-vitaare-blue text-white px-3 py-3 rounded-md text-base font-medium hover:bg-vitaare-darkBlue">Fale Conosco</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section id="inicio" class="hero-bg min-h-[85vh] flex items-center pt-20 relative overflow-hidden">
+        <!-- Decorative yellow accent -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-vitaare-yellow rounded-bl-full opacity-20 transform translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-10 left-10 w-24 h-24 border-4 border-vitaare-yellow rounded-full opacity-30 animate-pulse"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-4xl mx-auto text-vitaare-white fade-in">
+                <span class="inline-block py-1 px-3 rounded-full bg-vitaare-yellow text-vitaare-darkBlue text-sm font-bold tracking-wider mb-6 uppercase">Proteção & Elegância</span>
+                <h1 class="text-4xl md:text-5xl lg:text-7xl font-bold mb-6 leading-tight">
+                    Excelência em <span class="text-vitaare-yellow">Toldos e Coberturas</span> <br class="hidden md:block"> em todo Distrito Federal
+                </h1>
+                <p class="text-lg md:text-2xl mb-10 text-gray-200 font-light">
+                    Soluções sob medida em lonas e policarbonato para proteger e valorizar seu ambiente em toda Brasília e entorno.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#servicos" class="bg-vitaare-yellow text-vitaare-darkBlue px-8 py-4 rounded-full font-bold text-lg hover:bg-white shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1">
+                        Ver Projetos
+                    </a>
+                <a href="https://wa.me/5561992384313?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento!" target="_blank" class="bg-transparent border-2 border-vitaare-white text-vitaare-white px-8 py-4 rounded-full font-bold text-lg hover:bg-vitaare-white hover:text-vitaare-blue transition-all">
+                    <i class="fab fa-whatsapp mr-2"></i> Orçamento Grátis
+                </a>
+                </div>
+            </div>
+        </div>
+        <!-- Shape divider -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+            <svg class="relative block w-full h-12 md:h-20" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118,122.45,130.13,189.14,128,233.15,126.6,278.36,110.87,321.39,56.44Z" class="fill-vitaare-light"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- 2. Coberturas Section -->
+    <section id="coberturas" class="py-20 bg-vitaare-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-vitaare-darkBlue mb-4">Coberturas Em Geral</h2>
+                <div class="w-24 h-1 bg-vitaare-yellow mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">Projetos personalizados em lonas de alta resistência e policarbonato, unindo estética e máxima proteção contra intempéries.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="group relative overflow-hidden rounded-2xl shadow-xl cursor-pointer" onclick="abrirModal('img/foto-policarbonato.jpg')">
+                    <img src="img/foto-policarbonato.jpg" alt="Cobertura em Policarbonato" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-vitaare-darkBlue via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <span class="bg-vitaare-yellow text-vitaare-darkBlue text-xs font-bold px-2 py-1 rounded mb-2 inline-block">Premium</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">Policarbonato</h3>
+                        <p class="text-gray-200 text-sm">Alveolar ou Compacto. Ideal para quem busca iluminação natural com bloqueio UV, resistência a impactos e design moderno.</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl shadow-xl cursor-pointer" onclick="abrirModal('img/foto-lona.jpg')">
+                    <img src="img/foto-lona.jpg" alt="Cobertura em Lona" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-vitaare-darkBlue via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <span class="bg-vitaare-blue text-white text-xs font-bold px-2 py-1 rounded mb-2 inline-block">Versátil</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">Lonas Especiais</h3>
+                        <p class="text-gray-200 text-sm">Lonas sintéticas com tratamento antimofo e proteção UV. Diversas cores e tramas para controle térmico e luminosidade.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="imageModal" class="fixed inset-0 z-[60] bg-black bg-opacity-90 hidden flex items-center justify-center transition-opacity duration-300 opacity-0" onclick="fecharModal()">
+    <button class="absolute top-6 right-6 text-white hover:text-vitaare-yellow text-5xl font-light focus:outline-none transition-colors">&times;</button>
+    
+    <img id="modalImage" src="" alt="Projeto Vitaare Ampliado" class="max-w-[90%] max-h-[90vh] object-contain rounded-lg shadow-2xl transform scale-95 transition-transform duration-300" onclick="event.stopPropagation()">
+</div>
+    </section>
+
+    <!-- 3. Toldos Section -->
+    <section id="toldos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div class="max-w-2xl">
+                    <h2 class="text-3xl md:text-4xl font-bold text-vitaare-darkBlue mb-4">Nossos Toldos</h2>
+                    <div class="w-24 h-1 bg-vitaare-yellow rounded-full mb-6"></div>
+                    <p class="text-gray-600 text-lg">Linha completa de toldos para controle solar, proteção contra chuvas e ampliação de espaços residenciais e comerciais.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Toldo Retrátil -->
+                <div class="bg-vitaare-light rounded-xl p-6 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-blue-100 text-vitaare-blue rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-vitaare-blue group-hover:text-white transition-colors">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-vitaare-darkBlue mb-3">Retráteis</h3>
+                    <p class="text-gray-600 text-sm mb-4">Praticidade para abrir e fechar conforme a necessidade. Ideal para lojas, garagens e varandas.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fas fa-check text-vitaare-yellow mr-2"></i>Acionamento Manual</li>
+                        <li><i class="fas fa-check text-vitaare-yellow mr-2"></i>Opção Motorizada</li>
+                    </ul>
+                </div>
+
+                <!-- Toldo Cortina -->
+                <div class="bg-vitaare-light rounded-xl p-6 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-blue-100 text-vitaare-blue rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-vitaare-blue group-hover:text-white transition-colors">
+                        <i class="fas fa-person-booth"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-vitaare-darkBlue mb-3">Cortinas Rolo</h3>
+                    <p class="text-gray-600 text-sm mb-4">Fechamento vertical perfeito para áreas gourmet e sacadas. Proteção contra vento e chuva lateral.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fas fa-check text-vitaare-yellow mr-2"></i>Visor Transparente</li>
+                        <li><i class="fas fa-check text-vitaare-yellow mr-2"></i>Tecido Screen/Lona</li>
+                    </ul>
+                </div>
+
+                <!-- Toldo Mediterrâneo -->
+                <div class="bg-vitaare-light rounded-xl p-6 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-blue-100 text-vitaare-blue rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-vitaare-blue group-hover:text-white transition-colors">
+                        <i class="fas fa-archway"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-vitaare-darkBlue mb-3">Mediterrâneos</h3>
+                    <p class="text-gray-600 text-sm mb-4">Elegância europeia com design sofisticado, ideal para janelas.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fas fa-check text-vitaare-yellow mr-2"></i>Teto Retrátil</li>
+                        <li><i class="fas fa-check text-vitaare-yellow mr-2"></i>Alto Padrão</li>
+                    </ul>
+                </div>
+
+                <!-- Toldo Articulado -->
+                <div class="bg-vitaare-light rounded-xl p-6 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-blue-100 text-vitaare-blue rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-vitaare-blue group-hover:text-white transition-colors">
+                        <i class="fas fa-compress-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-vitaare-darkBlue mb-3">Articulados</h3>
+                    <p class="text-gray-600 text-sm mb-4">Braços invisíveis que se projetam para frente, deixando a área de circulação totalmente livre.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fas fa-check text-vitaare-yellow mr-2"></i>Manual ou Motorizado</li>
+                        <li><i class="fas fa-check text-vitaare-yellow mr-2"></i>Sensores de Vento/Sol</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Manutenção e Vedação -->
+    <section id="manutencao" class="py-20 bg-vitaare-blue text-white relative overflow-hidden">
+        <!-- Abstract background elements -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full border-8 border-vitaare-lightBlue opacity-20"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full border-8 border-vitaare-yellow opacity-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Manutenção, Vedação e Reparos em Geral</h2>
+                    <div class="w-24 h-1 bg-vitaare-yellow mb-6"></div>
+                    <p class="text-blue-100 text-lg mb-8">
+                        Seu toldo ou cobertura sofreu com o tempo? A Vitarii oferece serviço especializado para recuperar e prolongar a vida útil da sua estrutura.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="w-10 h-10 rounded-full bg-vitaare-yellow text-vitaare-darkBlue flex items-center justify-center">
+                                    <i class="fas fa-tools"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold">Troca de Lonas e Chapas</h4>
+                                <p class="text-blue-200 text-sm mt-1">Substituição do revestimento danificado por materiais novos e tecnológicos, aproveitando sua estrutura metálica.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="w-10 h-10 rounded-full bg-vitaare-yellow text-vitaare-darkBlue flex items-center justify-center">
+                                    <i class="fas fa-tint-slash"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold">Vedação contra Infiltrações</h4>
+                                <p class="text-blue-200 text-sm mt-1">Aplicação de selantes industriais e rufos para resolver problemas de goteiras e vazamentos em coberturas.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="w-10 h-10 rounded-full bg-vitaare-yellow text-vitaare-darkBlue flex items-center justify-center">
+                                    <i class="fas fa-cogs"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold">Manutenção de Engrenagens</h4>
+                                <p class="text-blue-200 text-sm mt-1">Lubrificação, ajuste e troca de redutores, manivelas, braços articulados e motores de automação.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Botão atualizado com a animação flutuante -->
+                    <div class="mt-10">
+                        <a href="https://wa.me/5561992384313?text=Olá,%20gostaria%20de%20solicitar%20uma%20visita%20técnica!" target="_blank" class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-base font-bold rounded-full text-vitaare-blue bg-white hover:bg-vitaare-yellow hover:text-vitaare-darkBlue transition-all shadow-lg hover:shadow-xl animate-bounce" style="animation-duration: 3s;">
+                            <i class="fab fa-whatsapp text-xl mr-2"></i> Solicitar Visita Técnica
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                <div class="w-full h-[350px] md:h-[500px] rounded-2xl overflow-hidden shadow-2xl relative">
+                    <!-- Substitua 'foto-manutencao.jpg' pelo nome exato da sua imagem -->
+                    <img src="img/foto-manutencao.jpg" alt="Equipe realizando manutenção" class="object-cover w-full h-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <!-- 5. Serviços (Carrossel) -->
+    <section id="servicos" class="py-20 bg-vitaare-light" 
+        x-data="{ 
+            abaAtiva: 'toldos',
+            slideAtual: 0,
+            loop: null,
+            touchStartX: 0,
+            touchEndX: 0,
+            
+            // Banco de dados das imagens
+            portfolio: {
+                toldos: [
+                    { img: 'img/toldo1.jpg', titulo: 'Toldo Retrátil de Enrolar', desc: 'Sombra ideal, garantindo conforto e um visual sofisticado para sua área de convivência ao ar livre.' },
+                    { img: 'img/toldo2.jpg', titulo: 'Toldo Retrátil', desc: 'Ideal para áreas gourmet, deixando a circulação livre.' },
+                    { img: 'img/toldo3.jpg', titulo: 'Climatização', desc: 'Controle solar inteligente e privacidade total.' },
+                    { img: 'img/toldo4.jpg', titulo: 'Privacidade ', desc: 'Proteção solar eficiente, reduzindo o calor e protegendo móveis, sem bloquear a vista.' },
+                    { img: 'img/toldo5.jpg', titulo: 'Articulado Premium', desc: 'Sistema de braços invisíveis que deixam a área de circulação totalmente livre.' },
+                    { img: 'img/toldo6.jpg', titulo: 'Comerciais', desc: 'Proteção para os clientes, mantendo a fachada livre e o ambiente aconchegante..' },
+                ],
+                coberturas: [
+                    { img: 'img/cob1.jpg', titulo: 'Cobertura Sombrite', desc: 'Design curvo e pilares laterais que deixam a área de manobra totalmente livre.' },
+                    { img: 'img/cob2.jpg', titulo: 'Cobertura Metálica com Estrutura em Madeira', desc: 'A combinação ideal entre resistência e sofisticação..' },
+                    { img: 'img/cob3.jpg', titulo: 'Estrutura Treliçada', desc: 'Estrutura metálica reforçada com acabamento escuro.' },
+                    { img: 'img/cob4.jpg', titulo: 'Cobertura Metálica Translúcida', desc: 'Cobertura que garante abrigo, sem bloquear a iluminação natural do seu ambiente.' }
+                ]
+            },
+
+            // Função para pegar a lista atual (Toldos ou Coberturas)
+            get listaAtual() {
+                return this.portfolio[this.abaAtiva];
+            },
+
+            // Navegação
+            // Navegação
+            proximo() {
+                // Se chegou na última foto da aba atual
+                if (this.slideAtual === this.listaAtual.length - 1) {
+                    // Troca para a outra aba e zera o contador de slides
+                    this.abaAtiva = this.abaAtiva === 'toldos' ? 'coberturas' : 'toldos';
+                    this.slideAtual = 0;
+                } else {
+                    // Se não, apenas passa para a próxima foto
+                    this.slideAtual++;
+                }
+                this.resetTimer();
+            },
+            
+            anterior() {
+                // Se está na primeira foto da aba atual e o usuário clicar para voltar
+                if (this.slideAtual === 0) {
+                    // Volta para a outra aba e vai para a última foto dela
+                    this.abaAtiva = this.abaAtiva === 'toldos' ? 'coberturas' : 'toldos';
+                    this.slideAtual = this.listaAtual.length - 1;
+                } else {
+                    // Se não, apenas volta uma foto
+                    this.slideAtual--;
+                }
+                this.resetTimer();
+            },
+            mudarAba(novaAba) {
+                this.abaAtiva = novaAba;
+                this.slideAtual = 0; // Volta pra primeira foto
+                this.resetTimer();
+            },
+            
+            // Autoplay
+            resetTimer() {
+                clearInterval(this.loop);
+                this.loop = setInterval(() => { this.proximo(); }, 8000);
+            },
+
+            // Lógica de deslizar no celular (Swipe)
+            handleSwipe() {
+                const threshold = 50;
+                if (this.touchStartX - this.touchEndX > threshold) this.proximo(); // Deslizou pra esquerda
+                if (this.touchEndX - this.touchStartX > threshold) this.anterior(); // Deslizou pra direita
+            }
+        }" 
+        x-init="resetTimer()">
+        
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-vitaare-darkBlue mb-4">Nossos Trabalhos</h2>
+                <div class="w-24 h-1 bg-vitaare-yellow mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">Conheça alguns dos projetos realizados e inspire-se para transformar o seu ambiente.</p>
+            </div>
+
+            <div class="flex mx-auto max-w-sm bg-gray-200 rounded-xl p-1 mb-10 shadow-inner">
+                <button 
+                    @click="mudarAba('toldos')" 
+                    :class="abaAtiva === 'toldos' ? 'bg-vitaare-blue text-white shadow-md transform scale-100' : 'text-gray-500 hover:text-gray-700 hover:bg-gray-300/50 scale-95'"
+                    class="w-1/2 py-3 rounded-lg font-bold text-sm md:text-base transition-all duration-300 ease-in-out uppercase tracking-wide">
+                    Toldos
+                </button>
+                <button 
+                    @click="mudarAba('coberturas')" 
+                    :class="abaAtiva === 'coberturas' ? 'bg-vitaare-blue text-white shadow-md transform scale-100' : 'text-gray-500 hover:text-gray-700 hover:bg-gray-300/50 scale-95'"
+                    class="w-1/2 py-3 rounded-lg font-bold text-sm md:text-base transition-all duration-300 ease-in-out uppercase tracking-wide">
+                    Coberturas
+                </button>
+            </div>
+
+            <div class="relative group rounded-2xl overflow-hidden shadow-2xl bg-gray-100"
+                 @touchstart="touchStartX = $event.touches[0].clientX"
+                 @touchend="touchEndX = $event.changedTouches[0].clientX; handleSwipe()">
+                
+                <div class="w-full h-[300px] sm:h-[400px] md:h-[500px] relative overflow-hidden rounded-2xl">                    <template x-for="(item, index) in listaAtual" :key="index">
+                        <div x-show="slideAtual === index" 
+                             class="absolute inset-0 w-full h-full"
+                             x-transition:enter="transition ease-out duration-700"
+                             x-transition:enter-start="opacity-0 scale-105"
+                             x-transition:enter-end="opacity-100 scale-100"
+                             x-transition:leave="transition ease-in duration-500"
+                             x-transition:leave-start="opacity-100"
+                             x-transition:leave-end="opacity-0">
+                            
+                            <img :src="item.img" :alt="item.titulo" class="w-full h-full object-cover rounded-2xl cursor-pointer hover:scale-105 transition-transform duration-[2000ms]" onclick="abrirModal(this.src)">
+                        </div>
+                    </template>
+                </div>
+
+                <button @click="anterior()" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/80 hover:bg-vitaare-yellow text-vitaare-darkBlue rounded-full flex items-center justify-center shadow-lg opacity-0 group-hover:opacity-100 transition-all duration-300 focus:outline-none">
+                    <i class="fas fa-chevron-left text-xl"></i>
+                </button>
+                
+                <button @click="proximo()" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/80 hover:bg-vitaare-yellow text-vitaare-darkBlue rounded-full flex items-center justify-center shadow-lg opacity-0 group-hover:opacity-100 transition-all duration-300 focus:outline-none">
+                    <i class="fas fa-chevron-right text-xl pl-1"></i>
+                </button>
+            </div>
+
+            <!-- Título e Descrição da Foto Atual -->
+            <!-- Adicionada a classe 'relative' e aumentada a altura para 'h-32' para dar mais espaço -->
+            <div class="relative text-center mt-8 px-4 h-32 md:h-28">
+                <template x-for="(item, index) in listaAtual" :key="index">
+                    <!-- A classe 'absolute w-full left-0' impede que um texto empurre o outro durante a troca -->
+                    <div x-show="slideAtual === index" 
+                         x-transition.opacity.duration.500ms
+                         class="absolute w-full left-0">
+                        <h3 class="text-2xl font-bold text-vitaare-darkBlue mb-2" x-text="item.titulo"></h3>
+                        <p class="text-gray-600 max-w-2xl mx-auto" x-text="item.desc"></p>
+                    </div>
+                </template>
+            </div>
+
+            <!-- Indicadores (Bolinhas Dinâmicas) -->
+            <!-- Margem superior alterada de 'mt-2' para 'mt-8' para afastar bem dos textos -->
+            <div class="flex justify-center gap-2 mt-8">
+                <template x-for="(item, index) in listaAtual" :key="index">
+                    <button 
+                        @click="slideAtual = index; resetTimer()" 
+                        :class="slideAtual === index ? 'w-8 bg-vitaare-blue' : 'w-3 bg-gray-300 hover:bg-gray-400'"
+                        class="h-3 rounded-full transition-all duration-300 focus:outline-none"
+                        :aria-label="'Ir para foto ' + (index + 1)"></button>
+                </template>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Quem Somos -->
+    <section id="quemsomos" class="py-20 bg-vitaare-light border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <!-- Logo Display -->
+                <div class="w-full md:w-1/3 flex justify-center">
+                    <div class="w-64 h-64 bg-white rounded-full shadow-2xl flex items-center justify-center border-4 border-vitaare-blue p-6 relative">
+                        <!-- Detalhe decorativo em amarelo -->
+                        <div class="absolute -top-4 -right-4 w-12 h-12 bg-vitaare-yellow rounded-full z-0"></div>
+                        
+                        <!-- Altere 'img/sua-logo.png' para o nome exato do seu arquivo -->
+                        <img src="img/logo-vitarii.png" alt="Logo Vitaare" class="w-full h-full object-contain relative z-10">
+                    </div>
+                </div>
+
+                <!-- Text Content -->
+                <div class="w-full md:w-2/3">
+                    <h2 class="text-3xl md:text-4xl font-bold text-vitaare-darkBlue mb-4">Quem Somos</h2>
+                    <div class="w-24 h-1 bg-vitaare-yellow mb-6"></div>
+                    <h3 class="text-xl text-vitaare-blue font-semibold mb-4">Tradição, Qualidade e Compromisso em cada projeto.</h3>
+                    
+                    <div class="prose text-gray-600 max-w-none space-y-4">
+                        <p>
+                            A <strong>Vitarii Toldos e Coberturas</strong> nasceu da paixão por transformar e proteger ambientes. Somos uma empresa especializada na fabricação, instalação e manutenção de toldos e coberturas em lonas e policarbonato, atendendo clientes residenciais e corporativos.
+                        </p>
+                        <p>
+                            Nosso nome, inspirado na palavra 'vitalidade', reflete nossa missão: trazer nova vida aos seus espaços externos. Acreditamos que uma cobertura bem projetada não apenas protege contra o sol e a chuva, mas integra ambientes, cria áreas de convívio e agrega valor estético ao seu imóvel.
+                        </p>
+                        <p>
+                            Trabalhamos com materiais de primeira linha, estruturas robustas e uma equipe técnica altamente qualificada para garantir que cada projeto seja executado com perfeição, segurança e dentro do prazo. Do projeto inicial à manutenção preventiva, a Vitarii é sua parceira de confiança.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+                        <div class="text-center p-4 bg-white rounded-lg shadow-sm border border-gray-100">
+                            <i class="fas fa-medal text-3xl text-vitaare-yellow mb-2"></i>
+                            <p class="font-bold text-vitaare-darkBlue">Alta Qualidade</p>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-lg shadow-sm border border-gray-100">
+                            <i class="fas fa-clock text-3xl text-vitaare-yellow mb-2"></i>
+                            <p class="font-bold text-vitaare-darkBlue">Pontualidade</p>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-lg shadow-sm border border-gray-100">
+                            <i class="fas fa-user-shield text-3xl text-vitaare-yellow mb-2"></i>
+                            <p class="font-bold text-vitaare-darkBlue">Garantia</p>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-lg shadow-sm border border-gray-100">
+                            <i class="fas fa-hand-holding-usd text-3xl text-vitaare-yellow mb-2"></i>
+                            <p class="font-bold text-vitaare-darkBlue">Preço Justo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-vitaare-darkBlue mb-4">Perguntas Frequentes</h2>
+                <div class="w-24 h-1 bg-vitaare-yellow mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600">Tire suas dúvidas sobre nossos produtos e serviços.</p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="faq-button w-full flex justify-between items-center p-5 bg-vitaare-light hover:bg-gray-50 transition-colors focus:outline-none" onclick="toggleFaq(this)">
+                        <span class="font-semibold text-vitaare-darkBlue text-left">Qual a diferença entre policarbonato alveolar e compacto?</span>
+                        <i class="fas fa-chevron-down text-vitaare-blue transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 bg-white">
+                        <div class="p-5 text-gray-600 border-t border-gray-100">
+                            O <strong>alveolar</strong> possui cavidades internas (alvéolos) semelhantes a um vidro canelado, é mais leve e possui custo menor. O <strong>compacto</strong> é maciço, liso como um vidro temperado, altamente resistente a impactos e oferece transparência total, porém com um custo mais elevado. Ambos possuem proteção UV.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="faq-button w-full flex justify-between items-center p-5 bg-vitaare-light hover:bg-gray-50 transition-colors focus:outline-none" onclick="toggleFaq(this)">
+                        <span class="font-semibold text-vitaare-darkBlue text-left">Vocês fazem automação de toldos já existentes?</span>
+                        <i class="fas fa-chevron-down text-vitaare-blue transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 bg-white">
+                        <div class="p-5 text-gray-600 border-t border-gray-100">
+                            Sim, realizamos a motorização de toldos articulados e cortinas rolo que possuem sistema manual, desde que o tubo e a estrutura atual suportem a instalação do motor tubular. Uma visita técnica é necessária para avaliação.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="faq-button w-full flex justify-between items-center p-5 bg-vitaare-light hover:bg-gray-50 transition-colors focus:outline-none" onclick="toggleFaq(this)">
+                        <span class="font-semibold text-vitaare-darkBlue text-left">Quanto tempo dura a lona de um toldo?</span>
+                        <i class="fas fa-chevron-down text-vitaare-blue transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 bg-white">
+                        <div class="p-5 text-gray-600 border-t border-gray-100">
+                            A durabilidade depende do material escolhido e da exposição às intempéries. Lonas de PVC de boa qualidade duram em média de 3 a 5 anos. Já tecidos acrílicos e telas solares (screen) podem durar de 5 a 10 anos, se for realizada a limpeza adequada e manutenção preventiva.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="faq-button w-full flex justify-between items-center p-5 bg-vitaare-light hover:bg-gray-50 transition-colors focus:outline-none" onclick="toggleFaq(this)">
+                        <span class="font-semibold text-vitaare-darkBlue text-left">Como funciona o orçamento? É cobrada visita técnica?</span>
+                        <i class="fas fa-chevron-down text-vitaare-blue transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 bg-white">
+                        <div class="p-5 text-gray-600 border-t border-gray-100">
+                            Nosso orçamento inicial pode ser feito via WhatsApp mediante envio de fotos e medidas aproximadas. Para o orçamento definitivo e projeto, agendamos uma visita técnica gratuita (dentro da nossa área de cobertura) para tirar as medidas exatas e avaliar as condições de instalação.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 7. CTA (Chamada para Ação Final) -->
+    <section class="hero-bg py-24 relative overflow-hidden flex items-center justify-center">
+        
+        <!-- Shape divider (Cava virada pra cima) fazendo a transição do FAQ -->
+        <div class="absolute top-0 left-0 w-full overflow-hidden leading-none transform rotate-180">
+            <svg class="relative block w-full h-12 md:h-20" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <!-- A cor fill-white faz ele se misturar com o fundo da seção anterior (FAQ) -->
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118,122.45,130.13,189.14,128,233.15,126.6,278.36,110.87,321.39,56.44Z" class="fill-white"></path>
+            </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center fade-in">
+            <span class="inline-block py-1 px-3 rounded-full bg-vitaare-yellow text-vitaare-darkBlue text-sm font-bold tracking-wider mb-6 uppercase">Orçamento Sem Compromisso</span>
+            
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+                Pronto para transformar o seu ambiente com <span class="text-vitaare-yellow">qualidade</span>?
+            </h2>
+            
+            <p class="text-xl text-gray-200 mb-10 font-light max-w-2xl mx-auto">
+                Fale com nossos especialistas agora mesmo. Agendamos uma visita técnica e projetamos a solução ideal para você.
+            </p>
+            
+            <a href="https://wa.me/5561992384313?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento!" target="_blank" class="inline-flex items-center justify-center px-10 py-5 border border-transparent text-xl font-bold rounded-full text-vitaare-darkBlue bg-vitaare-yellow hover:bg-white transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1 animate-bounce" style="animation-duration: 3s;">
+                <i class="fab fa-whatsapp text-3xl mr-3"></i> Falar no WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- 7. Contato & Footer -->
+    <footer id="contato" class="bg-vitaare-darkBlue text-white pt-16 pb-8 border-t-8 border-vitaare-yellow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                
+                <!-- Brand Info -->
+                <div class="col-span-1 md:col-span-2 lg:col-span-1">
+                    <div class="mb-6">
+                        <!-- Altere 'img/sua-logo.png' para o nome exato do seu arquivo -->
+                        <!-- A classe brightness-0 invert (opcional) deixa a logo totalmente branca. Se a sua logo já for clara, pode apagar essas duas palavras. -->
+                        <img src="img/favicon.png" alt="Vitaare Toldos e Coberturas" class="h-12 w-auto object-contain">
+                        <span class="font-bold text-2xl tracking-tight text-white">Vitarii</span>
+                    </div>
+                    <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+                        Especialistas em toldos, coberturas e soluções para proteção solar e de intempéries. Qualidade que você vê, durabilidade que você confia.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-vitaare-blue flex items-center justify-center hover:bg-vitaare-yellow hover:text-vitaare-darkBlue transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-vitaare-blue flex items-center justify-center hover:bg-vitaare-yellow hover:text-vitaare-darkBlue transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-vitaare-yellow font-bold text-lg mb-4 uppercase tracking-wider text-sm">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#inicio" class="text-gray-300 hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-vitaare-blue"></i> Início</a></li>
+                        <li><a href="#coberturas" class="text-gray-300 hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-vitaare-blue"></i> Coberturas</a></li>
+                        <li><a href="#toldos" class="text-gray-300 hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-vitaare-blue"></i> Toldos</a></li>
+                        <li><a href="#servicos" class="text-gray-300 hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-vitaare-blue"></i> Galeria de Serviços</a></li>
+                        <li><a href="#quemsomos" class="text-gray-300 hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-vitaare-blue"></i> Quem Somos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <h4 class="text-vitaare-yellow font-bold text-lg mb-4 uppercase tracking-wider text-sm">Fale Conosco</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1.5 w-6 text-vitaare-blue"></i>
+                            <p class="text-gray-300 text-sm">
+                                ADE conjunto 24 lote 02 Águas Claras <br>
+                                Brasília - DF, CEP: 71990-360
+                            </p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope w-6 text-vitaare-blue"></i>
+                            <a href="mailto:contato@vitaare.com.br" class="text-gray-300 hover:text-white text-sm">vitaartoldos@gmail.com</a>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-id-card w-6 text-vitaare-blue"></i>
+                            <p class="text-gray-300 text-sm">CNPJ: 66.121.064/0001-59</p>
+                        </div>
+                        
+                        <!-- WhatsApp Button -->
+                        <div class="pt-4">
+                            <a href="https://wa.me/5561992384313?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento%20com%20a%20Vitarii!" target="_blank" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-bold rounded-lg text-vitaare-darkBlue bg-vitaare-yellow hover:bg-white hover:shadow-lg transition-all w-full sm:w-auto">
+                                <i class="fab fa-whatsapp text-2xl mr-2"></i> Orçamento pelo WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-blue-900 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-xs mb-4 md:mb-0">
+                    &copy; 2026 Óptima Ti. Todos os direitos reservados.
+                </p>
+                <p class="text-gray-500 text-xs">
+                    Vitarii proteção e estilo.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5561992384313?text=Olá,%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20vocês!" target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center text-3xl shadow-lg hover:scale-110 hover:shadow-xl transition-transform z-50 animate-bounce" style="animation-duration: 2s; animation-iteration-count: infinite;">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const icon = btn.querySelector('i');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            menu.classList.toggle('open');
+            if (menu.classList.contains('open')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        }
+
+        btn.addEventListener('click', toggleMenu);
+
+        // Close mobile menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if(menu.classList.contains('open')) {
+                    toggleMenu();
+                }
+            });
+        });
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-md', 'py-0');
+                navbar.classList.remove('py-2');
+            } else {
+                navbar.classList.add('py-2');
+                navbar.classList.remove('shadow-md', 'py-0');
+            }
+        });
+
+        // FAQ Accordion Logic
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            const allContents = document.querySelectorAll('.faq-content');
+            const allIcons = document.querySelectorAll('.faq-button i');
+
+            // Close all other accordions
+            allContents.forEach((item, index) => {
+                if (item !== content) {
+                    item.style.maxHeight = null;
+                    allIcons[index].style.transform = 'rotate(0deg)';
+                }
+            });
+
+            // Toggle current accordion
+            if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+        
+        // Initialize navbar padding
+        window.dispatchEvent(new Event('scroll'));
+        // --- LÓGICA DO MODAL DE IMAGENS ---
+const modal = document.getElementById('imageModal');
+const modalImg = document.getElementById('modalImage');
+
+function abrirModal(imageSrc) {
+    // Coloca a imagem clicada dentro do modal
+    modalImg.src = imageSrc;
+    // Tira a classe 'hidden' para o modal existir na tela
+    modal.classList.remove('hidden');
+    
+    // Um pequeno delay para a animação de suavidade (fade-in) funcionar no Tailwind
+    setTimeout(() => {
+        modal.classList.remove('opacity-0');
+        modalImg.classList.remove('scale-95');
+        modalImg.classList.add('scale-100');
+    }, 10);
+}
+
+function fecharModal() {
+    // Inicia a animação de sumir
+    modal.classList.add('opacity-0');
+    modalImg.classList.remove('scale-100');
+    modalImg.classList.add('scale-95');
+    
+    // Espera a animação acabar (300ms) para esconder o elemento de vez
+    setTimeout(() => {
+        modal.classList.add('hidden');
+        modalImg.src = ''; // Limpa a imagem
+    }, 300);
+}
+
+// Bônus de UX: Fechar o modal se o usuário apertar a tecla "ESC" no teclado
+document.addEventListener('keydown', function(event) {
+    if (event.key === "Escape" && !modal.classList.contains('hidden')) {
+        fecharModal();
+    }
+});
+        
+    </script>
+<script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</body>
+</html>
